@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "profile": "tmg-radar",
+  "week": "2026-W48",
+  "week_number": 48,
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "generated_at": "2026-11-30T16:55:27+00:00",
+  "backfilled": false,
+  "quiet_week": false,
+  "dry_run": false,
+  "provider": "claude_subscription",
+  "models": {
+    "score": "haiku",
+    "digest": "sonnet"
+  },
+  "headline": "CBAM deadlines and SAP tooling lead a week of industrial AI launches",
+  "summary": [
+    {
+      "text": "The EU set a timetable for CBAM certificate trading and annual compliance, giving importing manufacturers concrete deadlines and costs to plan for.",
+      "item_ids": [
+        "gn-351db3d082"
+      ]
+    },
+    {
+      "text": "SAP added three CBAM reporting applications, offering manufacturers already on SAP an ERP-based route to compliance without a separate tool.",
+      "item_ids": [
+        "gn-4973ee4476"
+      ]
+    },
+    {
+      "text": "Complex products need a full CBAM impact assessment, which means extra documentation and cost for makers of multi-component goods.",
+      "item_ids": [
+        "gn-afbec5e6bc"
+      ]
+    },
+    {
+      "text": "The Cyber Resilience Act applies to Swiss firms selling digital products into the EU, with security and reporting duties on a fixed timeline.",
+      "item_ids": [
+        "gn-d053ffd1fe"
+      ]
+    },
+    {
+      "text": "Industrial AI is moving into products: ABB launched a motor with built-in intelligence, Siemens extended AI to production planning, TDK offers a low-cost maintenance kit for SMBs, and FANUC and Hitachi announced a physical-AI partnership.",
+      "item_ids": [
+        "gn-f1d4fefe18",
+        "gn-3ecfdb0605",
+        "gn-a305a67481",
+        "gn-5fc0fc25ba"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "text": "Check which imported goods fall under CBAM, then map the new certificate and annual compliance deadlines to your purchasing and finance calendar. Ask SAP users whether the new CBAM apps cover your reporting needs.",
+      "item_ids": [
+        "gn-351db3d082",
+        "gn-4973ee4476",
+        "gn-afbec5e6bc"
+      ]
+    },
+    {
+      "text": "Inventory products with digital elements sold into the EU, including from Switzerland, and start a Cyber Resilience Act gap check on security and reporting processes.",
+      "item_ids": [
+        "gn-d053ffd1fe"
+      ]
+    },
+    {
+      "text": "Pilot a low-cost predictive maintenance kit or smart drives on one critical line. Plan SPS 2026 visits to vendors and check NRW programmes.",
+      "item_ids": [
+        "gn-a305a67481",
+        "gn-f1d4fefe18",
+        "gn-2e0105fac3",
+        "gn-a6bb0520fe"
+      ]
+    }
+  ],
+  "top_signal": "gn-351db3d082",
+  "stats": {
+    "scanned": 301,
+    "after_dedupe": 292,
+    "scored": 100,
+    "kept": 10,
+    "threats": 3,
+    "opportunities": 6,
+    "watch": 1,
+    "sources": 198,
+    "per_source": {
+      "arxiv": 4,
+      "google_news": 293,
+      "idw": 2,
+      "maschinenmarkt": 2,
+      "industry_of_things": 0
+    },
+    "per_news_type": {
+      "research": 0,
+      "competitor": 5,
+      "industry": 0,
+      "funding": 1,
+      "regulation": 3,
+      "events": 1
+    },
+    "per_signal": {
+      "threat": 3,
+      "opportunity": 6,
+      "watch": 1
+    },
+    "per_watch_field": {
+      "ai-production": 6,
+      "iiot-edge": 0,
+      "robotics": 0,
+      "regulation": 4
+    }
+  },
+  "items": [
+    {
+      "id": "gn-4973ee4476",
+      "source": "google_news",
+      "title": "CBAM-Berichte: SAP ergänzt seine Software um drei neue Anwendungen",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaTFHU2NneUdBT2xQS3FVQ0c0VnFpaDhsd1RaSVlGZEMtUGcxSV9paXBLTmhpX1RVakdXQzJQQThIbWMzQ0YtSWFuQzZ3RUpVLXpadVhieHdjOUpaNXhvZktQLU91RXg0YnR1ZWlzZXJWeWFtN3B3ZV9ZNXFhVzNCYVQyaVJqQ2R2N25pNUlld0tIMkJvbWtFSXI1SkZzWjZUOFUxNEVIQVgwWTJOR0tpNjZVQQ",
+      "date": "2026-11-29",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 8,
+      "reason": "SAP adds three CBAM reporting apps, giving manufacturers an existing ERP option for CBAM obligations without a separate tool.",
+      "publisher": "ad-hoc-news.de",
+      "story": "SAP adds CBAM reporting apps",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-351db3d082",
+      "source": "google_news",
+      "title": "EU Sets Timetable For CBAM Certificate Trading And Annual Compliance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczQ5T3BPVFpxeWVCMGM5Y1JWQ2Q3VmxlOUFFdnRNZ3UtbUZGMjM4dTNSbUYtLUtpS1dFem8xWFNENzVZOXNaRDVtZlM2dVJka09nSlg1VS01S1MxcFBhbS1FMk43MVM1WEJjaDhnOVc3ZlpsSkxUa01JLUZOdnR0QXdkNU5PRFI4M0ZIOUR2NVRnbUdzU0hVd2t3",
+      "date": "2026-11-27",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "The EU timetable for CBAM certificate trading and annual compliance sets concrete deadlines and costs that importing manufacturers must plan for now.",
+      "publisher": "Carbon Herald",
+      "story": "EU CBAM certificate trading timetable",
+      "also_reported_by": [
+        "EUROMETAL"
+      ]
+    },
+    {
+      "id": "gn-d053ffd1fe",
+      "source": "google_news",
+      "title": "The EU's Cyber Resilience Act: What Swiss Businesses Need To Do Now",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGZ4dlFQajZSMmd2c3NfRmtwTlhtTFlzaFltcFJXbUF6QTFaVGdlN1p6dnUtUDdZUWFtODFieDFubC11OTZ0c0pQT2VyU3g1SUR3Tk5XOHBGT2hnT0VBY3JEZVhidUN6ZVVVaHBQeUE4SEdlOWc4MnBoQWVkcmxuc3lKano3WklVeFNna2pqajVDVkJBcFJ1Y3NBSGNMaVhZbHI4VVRlWUQwZmlaS3FOVFVUOERMbFkxMEpmVmdic0ppQWdIRnBCRw",
+      "date": "2026-11-27",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "Cyber Resilience Act obligations apply to Swiss firms selling digital products into the EU, requiring security and reporting measures on a fixed timeline.",
+      "publisher": "Legal 500",
+      "story": "Cyber Resilience Act Swiss obligations",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-5fc0fc25ba",
+      "source": "google_news",
+      "title": "Hitachi und FANUC verbünden sich für physische industrielle KI in autonomen Fabriken",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTzNZUGNmZzhtQl9DNkg5eEdpX0xfMHRreTZ4ZG9TZnZFVm5SY3NpVWxNdWZMYzJpemdBdDVHZUZrU1VwdmdsMldOekh3UkVvM3Bxckh1RVJWNkNEZ1VZUjZYdVVTb1lJSHVnUVY5TFFqY19DVl9zdE52M2xSY1E0ZldZVFJTSWRFTGE4bjl2b2pzbjNUTnM2RFUwdldfak9SblAyYWEwRXdvSzk3",
+      "date": "2026-11-24",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "competitor",
+      "signal": "watch",
+      "relevance": 8,
+      "reason": "FANUC and Hitachi's physical-AI partnership for autonomous factories points to new AI control options on FANUC platforms; mid-sized users should track availability and integration cost.",
+      "publisher": "Foro3D",
+      "story": "Hitachi FANUC physical AI partnership",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-afbec5e6bc",
+      "source": "google_news",
+      "title": "CBAM: complex products need full impact assessment",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcHN2anc0Vm9EUklzYmpqd1QxQl9EUGlrWHpxUGF4ZWx2V0lGR2pJODhFdUlIZEZiejVqeEV4VFh5bllEcmxIMU1LUDBjSldPa1BvdTVqM3Z3U2dKbHQ0QWF2ODZjNTBCWmZHUHg3VU5TUlpqNFUyUW82alJaLWJsTUVKV18",
+      "date": "2026-11-26",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 7,
+      "reason": "Complex products such as wind components need full CBAM impact assessment, so manufacturers of complex goods face added documentation and cost obligations.",
+      "publisher": "WindEurope",
+      "story": "WindEurope CBAM complex products assessment",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-3ecfdb0605",
+      "source": "google_news",
+      "title": "Siemens baut industrielle KI für Produktionsplanung und Roboter zum Auspacken von Waren aus",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOFJXUDkxcngyM29td2F3d1Z6SngzNzFGd25CYnNZcjNHbmRlRnBkUG5Kd280U0pCbkJqc2tKdXBIYS1oR1RJbGpkSmZNZ3lka19pLXBoaWo2Y2lMU09DN3gzWXhFWERSY0FKV0NqUW0xVWkyV1d0TDJpWUMwYVFsSVk2NUJDYnlXREI3MjFMeXR6dmVr",
+      "date": "2026-11-25",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "Siemens extends industrial AI to production planning and robotic unpacking, a near-term option for mid-sized plants facing labour shortage, pending pricing details.",
+      "publisher": "Unite.AI",
+      "story": "Siemens industrial AI planning robots",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-a6bb0520fe",
+      "source": "google_news",
+      "title": "News, Nordrhein-Westfalen, Regional: Nordrhein-Westfalen will industrielle KI selbst entwickeln",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUczdjg0WjdONVNpb1RyTjBGMjdxZXRsaFFzeUxoTTFpanV2NW9hQ3BUNHNjUERhY05BWWo3NnJJNTBJUF9QRXV6SU5iMERjR1kwQUV6VFFOQ0Z6Mkd5cFZMTTZDY0M0ZG1GektnbEJCcXI0V3Q3NWg2M0pXbm5wYXZ4WjBJMERoNGtWYkFHUUJJeFNoN0VN",
+      "date": "2026-11-25",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "funding",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "A state initiative to build industrial AI in-house could offer Mittelstand plants access to public programmes and shared tools.",
+      "publisher": "tixio - Nachrichten",
+      "story": "NRW develops industrial AI itself",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-2e0105fac3",
+      "source": "google_news",
+      "title": "SPS 2026 rückt industrielle KI in den Mittelpunkt",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeG1wR0dGZUJyQW1WNnFESFNqWTJicFZWRXpsbXZFWkduam1IM3M4R0JkYkNZS1QtMlh2d1F6ZnM5d2xyUG45RmNRM3RmdnFNVUNFQ0Z4QncxZXdEeHBLMmxKWjdSNERrR0Y2V0VYLWQ5OWtpWXdZWTk1dFdlLTN1c19ZNkV1R28",
+      "date": "2026-11-24",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "events",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "SPS 2026 centres industrial AI, so mid-sized plant managers can scout shop-floor AI vendors and affordable use cases in one place.",
+      "publisher": "packaging journal",
+      "story": "SPS 2026 industrial AI focus",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-f1d4fefe18",
+      "source": "google_news",
+      "title": "ABB helps scale industrial AI with world’s first motor featuring built-in intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeVVyV0RXc0FCTWNyUnU3aU1tRGJPUGlXTG5sVlBRcU5Lc2g2bGY1eWtSZXhRY3Z5ZnNteS1OMjItV0h1NTVGNVR3NENtTWg2MGhWZTFNMXBpRlc1T21GYVNUcTZhNklTWTIzWERvTWJjd29CVHpERTJvSk14b2x1VkduaVEyS3RmRDFjTllfeDFyTGJIT21WLVFkU29JcTVPTVk4aW9TQVp4RE9JQmVxRERvMnN4YVVGNkhrX252dWJUZw",
+      "date": "2026-11-24",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "ABB's motor with built-in intelligence offers a low-effort way for mid-sized plants to add condition data and edge analytics to existing drive fleets.",
+      "publisher": "ABB",
+      "story": "ABB motor with built-in intelligence",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-a305a67481",
+      "source": "google_news",
+      "title": "TDK SensEI Democratizes Predictive Maintenance for SMBs with edgeRX Starter",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQXBPMExaTXRHVzY0RVlmWWE5aC1NRVAyWGFjR3Nkd3dOcV9kMWpmUHdIMTZsMlpMbVV5VG00T2o1V0oxQzRPT2VfekFaVzNzdnlmeXRKY2tickRBeXN6V1ZzVHhic01MTy15LWFRRFJjZVRTZ05DUjRjUTVyeTdNdEZURjhqNVVwUjcyblgtR01WS0x2Z3lhdGhrRUp0eTdhcTM4WElwQm9oUGZqdmhkTUN3LVNCcEZoMjQ1SjJB",
+      "date": "2026-11-23",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "TDK's low-cost predictive maintenance starter kit targets SMBs, giving mid-sized plants an affordable entry point for condition monitoring.",
+      "publisher": "Industrial Equipment News",
+      "story": "TDK SensEI edgeRX Starter launch",
+      "also_reported_by": []
+    }
+  ]
+}

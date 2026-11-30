@@ -4,6 +4,25 @@
       "id": "tmg-radar",
       "weeks": [
         {
+          "week": "2026-W48",
+          "file": "digests/tmg-radar/2026-W48.json",
+          "window": {
+            "start": "2026-11-23",
+            "end": "2026-11-29"
+          },
+          "headline": "CBAM deadlines and SAP tooling lead a week of industrial AI launches",
+          "kept": 10,
+          "scanned": 301,
+          "signals": {
+            "threat": 3,
+            "opportunity": 6,
+            "watch": 1
+          },
+          "backfilled": false,
+          "quiet_week": false,
+          "generated_at": "2026-11-30T16:55:27+00:00"
+        },
+        {
           "week": "2026-W47",
           "file": "digests/tmg-radar/2026-W47.json",
           "window": {
@@ -65,5 +84,5 @@
       "fictional": false
     }
   ],
-  "updated_at": "2026-11-24T02:33:16+00:00"
+  "updated_at": "2026-11-30T16:55:27+00:00"
 }
