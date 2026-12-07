@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "profile": "tmg-radar",
+  "week": "2026-W49",
+  "week_number": 49,
+  "window": {
+    "start": "2026-11-30",
+    "end": "2026-12-06"
+  },
+  "generated_at": "2026-12-07T16:59:39+00:00",
+  "backfilled": false,
+  "quiet_week": false,
+  "dry_run": false,
+  "provider": "claude_subscription",
+  "models": {
+    "score": "haiku",
+    "digest": "sonnet"
+  },
+  "headline": "EU extends CBAM to 417 downstream products from 2028",
+  "summary": [
+    {
+      "text": "The EU agreed to extend CBAM to 417 downstream products from 2028 and keeps a safeguard clause, so metal and machinery manufacturers face new carbon reporting and cost duties.",
+      "item_ids": [
+        "gn-5a58b768a8",
+        "gn-a5d1b1041b"
+      ]
+    },
+    {
+      "text": "German machinery industry voices warn that a wider CBAM could push machinery production out of Europe, raising cost and reporting burdens for machine builders.",
+      "item_ids": [
+        "gn-c14d36cf14"
+      ]
+    },
+    {
+      "text": "The EU is also adjusting CBAM and the Packaging Regulation (PPWR), so manufacturers should check the revised deadlines and scope.",
+      "item_ids": [
+        "gn-e83fc92702"
+      ]
+    },
+    {
+      "text": "A proof of concept showed cross-company CO2 data exchange for CBAM, which suppliers can use to prepare emissions data sharing with customers.",
+      "item_ids": [
+        "gn-4c9cff153a"
+      ]
+    },
+    {
+      "text": "Cyber Resilience Act guidance on software bills of materials and secure updates means makers of connected products must plan compliance well before the 2027 obligations.",
+      "item_ids": [
+        "gn-27d8d2da06",
+        "gn-854648905b"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "text": "Check whether your products or purchased inputs appear among the 417 CBAM downstream goods, and start collecting product-level CO2 data from suppliers.",
+      "item_ids": [
+        "gn-5a58b768a8",
+        "gn-a5d1b1041b",
+        "gn-4c9cff153a"
+      ]
+    },
+    {
+      "text": "Start a Cyber Resilience Act gap check for connected products, covering software bills of materials and secure update processes, ahead of the 2027 obligations.",
+      "item_ids": [
+        "gn-27d8d2da06",
+        "gn-854648905b"
+      ]
+    },
+    {
+      "text": "Review the EU industrial AI initiatives for funding that fits your plant, and confirm the revised PPWR scope with packaging owners.",
+      "item_ids": [
+        "gn-d11b98c9be",
+        "gn-e83fc92702"
+      ]
+    }
+  ],
+  "top_signal": "gn-5a58b768a8",
+  "stats": {
+    "scanned": 440,
+    "after_dedupe": 426,
+    "scored": 100,
+    "kept": 8,
+    "threats": 5,
+    "opportunities": 2,
+    "watch": 1,
+    "sources": 255,
+    "per_source": {
+      "arxiv": 19,
+      "google_news": 420,
+      "idw": 1,
+      "maschinenmarkt": 0,
+      "industry_of_things": 0
+    },
+    "per_news_type": {
+      "research": 0,
+      "competitor": 0,
+      "industry": 1,
+      "funding": 1,
+      "regulation": 6,
+      "events": 0
+    },
+    "per_signal": {
+      "threat": 5,
+      "opportunity": 2,
+      "watch": 1
+    },
+    "per_watch_field": {
+      "ai-production": 1,
+      "iiot-edge": 0,
+      "robotics": 0,
+      "regulation": 7
+    }
+  },
+  "items": [
+    {
+      "id": "gn-5a58b768a8",
+      "source": "google_news",
+      "title": "CBAM-Einigung: 417 nachgelagerte Produkte ab 2028",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTEU2TGNTYzN2SFk5eEZ2NjlLeFY2MExMNGZUMVZ1TnNFZDhlRVJQNjIyajNDR25IZXJ6c195eFVQMWZqVXY5akpxdFdLQnBrbUVBM3I3bUdrUEJqOVNUSmxHeDFJcUR0Z3pUYzQ2YmpKQTloVHQyYjlFVTY2VGotcjRGOGRxZHg3b2pPX1NCMlRjUGc",
+      "date": "2026-12-04",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 9,
+      "reason": "EU agreed a CBAM extension to 417 downstream products from 2028, so metal and machinery customers will face new carbon reporting and cost obligations.",
+      "publisher": "Pressefeuer",
+      "story": "CBAM downstream extension from 2028",
+      "also_reported_by": [
+        "Torque-Expo",
+        "Металлургпром",
+        "Kallanish Commodities",
+        "Renewables Now",
+        "WindEurope",
+        "IndexBox"
+      ]
+    },
+    {
+      "id": "gn-a5d1b1041b",
+      "source": "google_news",
+      "title": "EU widens CBAM to 417 downstream goods, retains safeguard clause",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHQzVkpFcktwWnd0Ymt4Sno4Mk1KNkVwcmZSQlBtcUdNbDdubTlaazhCckdOODMtc3VCeHprUGpLNnM4bWV0VDRpVDdGS3dTQ2hncVc3YXhhNnpMTHpacWtwMXNybEhxTW1GMXMtSURkZmgxblRZdzk5NHdHaWtyU2c5Qm5ZN09CZk9sdmVTZw",
+      "date": "2026-12-03",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 9,
+      "reason": "The EU widens CBAM to 417 downstream goods, so manufacturers importing or exporting these products will face new carbon-cost obligations and reporting duties.",
+      "publisher": "EUROMETAL",
+      "story": "EU CBAM expansion to 417 goods",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-c14d36cf14",
+      "source": "google_news",
+      "title": "German machinery industry warns CBAM expansion could drive machinery production out of Europe",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZE9GNTkyOVcxdDRYVGRaWUduOXE5eWpJYmZiN3JMWUJyaDFrRm41TXRPZXU1eXlWbVhHdnJtdl93RUhfVmkxb3Z4TV9jYXJBakJ5TG9EQjRBcHZFOXZ6TklfSkJFbTJMN1Rma3hPSkczcXZSbUptcnBYLXlMZGN3b3RobFlFVDZGN1A1ZW5pbzRTV3VsV1AzWUh2aHFrekpKNnFRcWRCRUo0cTFIM0o0MFRqSE9OTHR4Y0d5TnRfclJ6b1hrU2VibjNzWm4ya2FVcXp6OHhJdlR3enJRSUxnNkwwaUNuOUtYQmtn",
+      "date": "2026-12-04",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "The VDMA-aligned warning says a wider CBAM could push machinery production out of Europe, raising cost and reporting burdens for machine builders.",
+      "publisher": "SteelOrbis",
+      "story": "German machinery warns of CBAM expansion",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-e83fc92702",
+      "source": "google_news",
+      "title": "EU To Adjust The CBAM And The PPWR",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0J4WmpXWTg0WWJLNEt4MHB5ZDdHY3NRM1NxNW5FcXV5U1BkNVM1TkE4Xzg5a3pfZkdmWVB5M2k3VlA0THFubGZJVWJ5NUkzT0dUVFREdkdud2oxOG90Z0o3RUVlMnVERXZFZlpTd3JtN0ZNMUFCaUNPa19oazktcmJMVQ",
+      "date": "2026-12-04",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "watch",
+      "relevance": 8,
+      "reason": "EU changes to CBAM and the Packaging Regulation affect reporting and packaging obligations, and manufacturers need to check the revised deadlines and scope.",
+      "publisher": "JD Supra",
+      "story": "EU adjusts CBAM and PPWR rules",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-27d8d2da06",
+      "source": "google_news",
+      "title": "Cyber Resilience Act: Software-Stücklisten und sichere Updates. Aktuelle Umsetzungshilfen der ENISA im Praxistest",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYXJfU3YyeHU0dVBkZ29CQWpzQmphd3IyQ0hLUWJlWXVtZlhXYzhJVE5tUXdCNmh6dDIweTNoa3JQN0JDcUhYVjBTWEE1WXNBdU4zQXZlWVc1TWFoM2R5QmZfR2xmRUR3NjVzb09ZQUhBLUVVUmc0SlpGVy03VFQ4UnJELUJLXzZFY1Y5VnpEY0tud0ZM",
+      "date": "2026-12-03",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "Cyber Resilience Act guidance on software bills of materials and secure updates means machine makers must plan product compliance well before the 2027 obligations.",
+      "publisher": "Taylor Wessing",
+      "story": "Cyber Resilience Act implementation guidance",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-4c9cff153a",
+      "source": "google_news",
+      "title": "Proof of concept demonstrates cross border and cross company CO2 emissions data exchange to support compliance with the EU Carbon Border Adjustment Mechanism (CBAM)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTkprVVBORXBnTm1CNzZiTmczUV8tM2VfS1RHUV9aMHZrSFVLNDkzNEhtSEc5ckdMRXFJbnFkeWxWOHU4NGk0bldaOEZ2em5HTTdTMGgyRnBmYzMtVVRLcHhZblVPYUJRZ2hUMjJHZW51d1RKdS00U1ZJSlc5QV84QWxleFBRNHFmZWpJbWxqalc0bVVTZXBBQ3BHME9WZzR3WjY3NHdRbm9ibk04TFlBRGZsanE2TmY4MEdFRDU5T1dFc3BBcmJYeFNubHowMnhxQTVFeWtOUW91YjNmVldTNDVFdnM",
+      "date": "2026-12-04",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "industry",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "Shows cross-company CO2 data exchange working for CBAM; mid-sized suppliers can prepare emissions data sharing with customers before reporting obligations tighten.",
+      "publisher": "JCN Newswire",
+      "story": "CBAM cross-company CO2 data exchange PoC",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-854648905b",
+      "source": "google_news",
+      "title": "Shifting Left: How the Cyber Resilience Act Just Made Secure-By-Design Non-Optional",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFAyTmRFVXVqV2ZIdFotRWFPdE1hVlMtVUQ3TnBFazljZ052b1J3Vm5KUTlPNDRlVFk3dlEtVFVZWTNkUU9rdFVZZWtuR3VnbXZBOVgzVExEOUplZVNYVGxsTWkwblhmYmFKVjBwWTJWMTRKMGhqZ3dHdmM3enhHWXlVSzZhM0cwSXc5M0tEMVpLT2RfMUlHR3ZRbVp0ZzFFYVk2eVRtVHYwWU1wQ2Z1Mll3aXpIdENadlRobmxURQ",
+      "date": "2026-12-04",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 7,
+      "reason": "Commentary stating Cyber Resilience Act secure-by-design duties are now mandatory, so manufacturers of connected products face design and documentation obligations.",
+      "publisher": "Cybersecurity Insiders",
+      "story": "CRA secure-by-design commentary",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-d11b98c9be",
+      "source": "google_news",
+      "title": "EU Unveils 10 Initiatives to Accelerate Industrial AI Growth",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ybmhfZXZaNlI5VHFNQ3UtZFhCYlczSUd4anh1LVZRNERYaFRBZHlPeUZyMFdIVVNUVE5KNFlFVXQ3UUdFUFh3alAwT3MtWDZFeVhpbE5Mdm1oc1hOemhVa2tvUjJmV0pqZzhDbw",
+      "date": "2026-12-03",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "funding",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "EU initiatives to accelerate industrial AI may open public funding and support programmes for mid-sized manufacturers, though details must be checked.",
+      "publisher": "Demokratis.co.id",
+      "story": "EU unveils industrial AI initiatives",
+      "also_reported_by": []
+    }
+  ]
+}

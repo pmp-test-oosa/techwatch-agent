@@ -4,6 +4,25 @@
       "id": "tmg-radar",
       "weeks": [
         {
+          "week": "2026-W49",
+          "file": "digests/tmg-radar/2026-W49.json",
+          "window": {
+            "start": "2026-11-30",
+            "end": "2026-12-06"
+          },
+          "headline": "EU extends CBAM to 417 downstream products from 2028",
+          "kept": 8,
+          "scanned": 440,
+          "signals": {
+            "threat": 5,
+            "opportunity": 2,
+            "watch": 1
+          },
+          "backfilled": false,
+          "quiet_week": false,
+          "generated_at": "2026-12-07T16:59:39+00:00"
+        },
+        {
           "week": "2026-W48",
           "file": "digests/tmg-radar/2026-W48.json",
           "window": {
@@ -84,5 +103,5 @@
       "fictional": false
     }
   ],
-  "updated_at": "2026-11-30T16:55:27+00:00"
+  "updated_at": "2026-12-07T16:59:39+00:00"
 }
