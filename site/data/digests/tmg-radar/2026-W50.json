@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "profile": "tmg-radar",
+  "week": "2026-W50",
+  "week_number": 50,
+  "window": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "generated_at": "2026-12-14T22:32:22+00:00",
+  "backfilled": false,
+  "quiet_week": false,
+  "dry_run": false,
+  "provider": "claude_subscription",
+  "models": {
+    "score": "haiku",
+    "digest": "sonnet"
+  },
+  "headline": "CRA deadline one year away; CBAM scope and certificate rules advance",
+  "summary": [
+    {
+      "text": "With one year left to the Cyber Resilience Act deadline, many manufacturers lag on compliance, putting market access for connected products at risk.",
+      "item_ids": [
+        "gn-6c2e55f895"
+      ]
+    },
+    {
+      "text": "CRA duties reach automation vendors and machine builders, who must plan cybersecurity documentation and vulnerability reporting for connected products.",
+      "item_ids": [
+        "gn-c5957c43a9"
+      ]
+    },
+    {
+      "text": "The EU trilogue agreement extends CBAM downstream, adding carbon cost and reporting burdens for steel- and aluminium-based parts, while VDMA demands relief and an EU committee cleared a step towards certificate sales.",
+      "item_ids": [
+        "gn-9e525a0a9a",
+        "gn-8c4fbac317",
+        "gn-43b5dcb897"
+      ]
+    },
+    {
+      "text": "The Bundesregierung wants to transpose the CSRD this year, so affected manufacturers should prepare reporting and data collection.",
+      "item_ids": [
+        "gn-9389a5aa81"
+      ]
+    },
+    {
+      "text": "Vendor options exist: Subaru adopted Siemens' digital product passport, and SAP with SUSE offers edge-based zero-downtime production.",
+      "item_ids": [
+        "gn-7f9c7ef7ff",
+        "gn-62f3d09aa5"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "text": "Run a CRA gap analysis for every product with digital elements: inventory products, assign security documentation and vulnerability-reporting owners, and set a one-year plan.",
+      "item_ids": [
+        "gn-6c2e55f895",
+        "gn-c5957c43a9"
+      ]
+    },
+    {
+      "text": "Check which purchased steel and aluminium inputs and parts fall under the extended CBAM, and ask suppliers for emissions data to estimate certificate costs.",
+      "item_ids": [
+        "gn-8c4fbac317",
+        "gn-9e525a0a9a",
+        "gn-43b5dcb897"
+      ]
+    },
+    {
+      "text": "Clarify with the CFO whether CSRD reporting applies once German transposition passes, and start data collection.",
+      "item_ids": [
+        "gn-9389a5aa81"
+      ]
+    }
+  ],
+  "top_signal": "gn-6c2e55f895",
+  "stats": {
+    "scanned": 366,
+    "after_dedupe": 355,
+    "scored": 100,
+    "kept": 8,
+    "threats": 6,
+    "opportunities": 2,
+    "watch": 0,
+    "sources": 221,
+    "per_source": {
+      "arxiv": 16,
+      "google_news": 333,
+      "idw": 11,
+      "maschinenmarkt": 2,
+      "industry_of_things": 4
+    },
+    "per_news_type": {
+      "research": 0,
+      "competitor": 2,
+      "industry": 0,
+      "funding": 0,
+      "regulation": 6,
+      "events": 0
+    },
+    "per_signal": {
+      "threat": 6,
+      "opportunity": 2,
+      "watch": 0
+    },
+    "per_watch_field": {
+      "ai-production": 0,
+      "iiot-edge": 1,
+      "robotics": 0,
+      "regulation": 7
+    }
+  },
+  "items": [
+    {
+      "id": "gn-6c2e55f895",
+      "source": "google_news",
+      "title": "One year until EU Cyber Resilience Act deadline, but manufacturers lag on compliance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbEFNSndnLW5ENzBpd0xPbEozcWlGMDNCNGJVdy01bGMxaVJpbjl4c2JiYWZ0V3JKaUFwSGlnSXdMNmJ3RkdtY3diZlM1QU83YTRlLTFvcDVpRHgyU2puLWVFOUJLLW1kNk5yd1p4U0ZHWVFhZm8wS3paVzMyVmF0WktKOTlqT25maDl3TWZianZRVWZjV3FXcGhQbU1oTWxCeWFZeHA3b2NLbm1SSWotQzZlczFDdm14Y080MjU2RERFUQ",
+      "date": "2026-12-11",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 9,
+      "reason": "With the Cyber Resilience Act deadline one year away and many manufacturers behind, products with digital elements need security compliance work now to avoid market access loss.",
+      "publisher": "IOT Insider",
+      "story": "CRA deadline approaching, manufacturers lagging compliance",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-43b5dcb897",
+      "source": "google_news",
+      "title": "EU committee clears step towards CBAM certificate sales",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT1hiY3hpcE9pMmpudW5KcXc3VTRXQ2I2cm50YlI5SUJqMGdNZUwyaXBVTS1IS2M2Mnd6OExpaXA2YUdMMFlPamxxb25YWU01c1RWc2VTQVdkZ1YxNkNvR0lOanNqQ1I2VkhFbGhPMEpJWjVBN29icFYtT0tpZUlNeHRSWnVaT3J2bi1NcHBaYlRId1NkQVF5czdoel8yZDNseUZZ",
+      "date": "2026-12-11",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "The EU committee's step toward CBAM certificate sales means importers of covered goods will face certificate purchase costs and reporting obligations, so cost planning is needed.",
+      "publisher": "CemNet.com",
+      "story": "EU committee clears CBAM certificate sales",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-9389a5aa81",
+      "source": "google_news",
+      "title": "CSRD: Bundesregierung will Umsetzung noch in diesem Jahr",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUZCQ2pmNXpEWjFNdlVfaG0wZzR5bzlrVkdHVG9UMF80ajFGMUFwUi1mbGExVkMwRnpHeUctTHFRb1daMnpLR2QzMVVMd1JfMURaUWRlcmZPZjljYWdCVHhyV3V0d0tkRWlpNk1YUGJ5eGo5VmlETWFPREI2RjNEWDZ5bVE0OXlTVGYyeA",
+      "date": "2026-12-11",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "Germany plans to transpose the CSRD this year, so affected manufacturers should prepare sustainability reporting obligations and data collection now.",
+      "publisher": "Table.Briefings",
+      "story": "German government CSRD transposition plan",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-8c4fbac317",
+      "source": "google_news",
+      "title": "CBAM downstream extenstion – ACEA reaction to the trilogue conclusions",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcGVZejZmZmVzTEtjMFJ4ekZEX0FYVUtHZVU0RjBpWEMwR25BaWNiUkJkVTFLa080YjhxakdxNWlpS0M2bHlCMWZ3a1B1WjE4M2hSb3lvM3hUY3Ruc05kSkV6M202RjJEN3ViX3p4dXdvdEtjd0lqcWh1dE5ydlhSTEdPSFhyWlhTeUdxbGJJeFd2QWIwWWlMWWdGdFo",
+      "date": "2026-12-10",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "The CBAM downstream extension would bring carbon costs on steel and aluminium-based machine parts and automotive components, so suppliers and builders should prepare reporting now.",
+      "publisher": "ACEA - European Automobile Manufacturers' Association",
+      "story": "CBAM downstream extension trilogue conclusions",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-9e525a0a9a",
+      "source": "google_news",
+      "title": "CBAM-Ausweitung: VDMA fordert Entlastung nach EU-Einigung",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJdGYyeURvREJSSE1BMVhyUkwzakZGdkZPVjBES2N0QXhPbFVaR25QT0xiMHlYczJXODlVWlZQTzNvYXQtTHRTd0t5X3lRV0VEY3IxWkJRVGl6X1hjcWlRZk94ZnlKZk9aeUIzb25MeE9keHN1bUpOYw",
+      "date": "2026-12-09",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "EU agreement extends CBAM scope, adding reporting and cost burdens on imported inputs for manufacturers; VDMA is demanding relief.",
+      "publisher": "WIR | Wirtschaft Regional",
+      "story": "EU CBAM scope extension agreement",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-c5957c43a9",
+      "source": "google_news",
+      "title": "How The EU Cyber Resilience Act Will Affect Industrial Automation And Connected Products",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOc2xaZ0NvVE5ka0JLXzB2UGl0XzFzeWxEY3g0TVY5bE83TFZqeGdEMEpHNHhlNWxESWI5dkZjeFNOLUJvOXd4d093RmlTTXk2c2Y3N0t2YW50VC05YjBRczNyVFpKcklKMUFwUzAzUUxKUVByajZQelpSSTVLZWVJMXk5cC1FTVVpZG92MGpWdlFGNnFkbWxMcmwyd3JyMzFSc3owQld1SVVyVEc3T01aNk1QZENCbElZTWRZQ0p5ckwtUVY2R2p2ODBLb1duSXRJVklSNFB2TGpnT01XUXNFcWZEa0REZw",
+      "date": "2026-12-09",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "CRA obligations reach automation vendors and machine builders; manufacturers must plan cybersecurity documentation and vulnerability reporting for connected products.",
+      "publisher": "Automation World",
+      "story": "EU Cyber Resilience Act automation impact",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-62f3d09aa5",
+      "source": "google_news",
+      "title": "Zero-Downtime Smart Factories: SAP Edge Meets SUSE",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRVhjdzZHU2pDbkFrVTE5SVF5U2h6ZVZnQWlhQ3VoMFFwallaQWMyTlVNNFhrMXRKN2RfOWV2dU1HcHRrWmNiOGhsWmhwN0N6dDNjNnpWU2w2UU5UR3E0ZHMxUUNTd0kxa3ZyYVRQNEFpSVl1VkRUYmtSc1Y5YXJoRlBR",
+      "date": "2026-12-08",
+      "snippet": "",
+      "watch_field": "iiot-edge",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "SAP and SUSE offer edge-based zero-downtime production, a concrete option for mid-sized plants already on SAP to add resilient shop-floor IT.",
+      "publisher": "E3-Magazin",
+      "story": "SAP Edge SUSE zero-downtime factories",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-7f9c7ef7ff",
+      "source": "google_news",
+      "title": "Subaru adopts Siemens digital product passport for EU vehicles",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzZTMzdUNXdYazhFMldBa3A1UUZGdXZBWFVXSjhDNXliMHJfbk9ZYWNpMHEwMDBLMW1rSVRiaU5kMGwtTE1KMmszQV9zdUtBd0g3X1BfOTNsMmhzTTVFVDVVV3pONFNLdkRTeDlTX0Y3WlZHNmJTcElNNzJ4Z1dFNkVGeVlFcmFyWS12aXlmZXlsQlpDSXc",
+      "date": "2026-12-08",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "Subaru's adoption of Siemens' digital product passport shows a ready vendor solution for EU passport duties that automotive suppliers can evaluate now.",
+      "publisher": "Engineering.com",
+      "story": "Subaru Siemens digital product passport adoption",
+      "also_reported_by": [
+        "Siemens Press"
+      ]
+    }
+  ]
+}

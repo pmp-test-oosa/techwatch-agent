@@ -4,6 +4,25 @@
       "id": "tmg-radar",
       "weeks": [
         {
+          "week": "2026-W50",
+          "file": "digests/tmg-radar/2026-W50.json",
+          "window": {
+            "start": "2026-12-07",
+            "end": "2026-12-13"
+          },
+          "headline": "CRA deadline one year away; CBAM scope and certificate rules advance",
+          "kept": 8,
+          "scanned": 366,
+          "signals": {
+            "threat": 6,
+            "opportunity": 2,
+            "watch": 0
+          },
+          "backfilled": false,
+          "quiet_week": false,
+          "generated_at": "2026-12-14T22:32:22+00:00"
+        },
+        {
           "week": "2026-W49",
           "file": "digests/tmg-radar/2026-W49.json",
           "window": {
@@ -103,5 +122,5 @@
       "fictional": false
     }
   ],
-  "updated_at": "2026-12-07T16:59:39+00:00"
+  "updated_at": "2026-12-14T22:32:22+00:00"
 }
