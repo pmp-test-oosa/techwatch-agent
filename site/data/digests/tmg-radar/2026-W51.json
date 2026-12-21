@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "profile": "tmg-radar",
+  "week": "2026-W51",
+  "week_number": 51,
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20"
+  },
+  "generated_at": "2026-12-21T12:59:05+00:00",
+  "backfilled": false,
+  "quiet_week": false,
+  "dry_run": false,
+  "provider": "claude_subscription",
+  "models": {
+    "score": "haiku",
+    "digest": "sonnet"
+  },
+  "headline": "CBAM reporting template and CRA design duties sharpen for manufacturers",
+  "summary": [
+    {
+      "text": "The EU Commission published a CBAM reporting template for the definitive phase, setting concrete emissions reporting duties for importers of steel, aluminium and other covered goods.",
+      "item_ids": [
+        "gn-e8b95c0c50"
+      ]
+    },
+    {
+      "text": "The EU is considering extra free carbon allowances for steel and CBAM-listed exports, which could ease carbon costs for metal exporters, but the measure is not yet decided.",
+      "item_ids": [
+        "gn-e1fa98e76d"
+      ]
+    },
+    {
+      "text": "Cyber Resilience Act duties for machine builders, including design-stage security and vulnerability reporting, have fixed deadlines, and Keysight has set up a certification body for CRA conformity assessment.",
+      "item_ids": [
+        "gn-c114e5e44a",
+        "gn-3180c5f032"
+      ]
+    },
+    {
+      "text": "Universal Robots' MC600 pairs a cobot with a MiR mobile base, and AMT added a mobile cobot palletizer, giving mid-sized plants ready-made options against labour shortage.",
+      "item_ids": [
+        "gn-3e8630c011",
+        "gn-656a706e6e"
+      ]
+    },
+    {
+      "text": "TARS Robotics is deploying embodied AI robots in Aptiv factories, and a new EU AI strategy for industry may bring SME support programmes.",
+      "item_ids": [
+        "gn-a61fa118c0",
+        "gn-4623ed4199"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "text": "Importers of steel, aluminium and other CBAM goods: check the new reporting template against your supplier emissions data and name an internal owner for definitive-phase reporting.",
+      "item_ids": [
+        "gn-e8b95c0c50"
+      ]
+    },
+    {
+      "text": "Machine builders: start a CRA gap analysis of connected products, covering design-stage security and vulnerability reporting, and look at conformity assessment options such as Keysight's.",
+      "item_ids": [
+        "gn-c114e5e44a",
+        "gn-3180c5f032"
+      ]
+    },
+    {
+      "text": "TMG consultants: shortlist clients with machine tending or end-of-line palletizing bottlenecks for a mobile cobot evaluation, and watch for SME funding under the EU AI strategy.",
+      "item_ids": [
+        "gn-3e8630c011",
+        "gn-656a706e6e",
+        "gn-4623ed4199"
+      ]
+    }
+  ],
+  "top_signal": "gn-e8b95c0c50",
+  "stats": {
+    "scanned": 335,
+    "after_dedupe": 318,
+    "scored": 100,
+    "kept": 8,
+    "threats": 2,
+    "opportunities": 5,
+    "watch": 1,
+    "sources": 214,
+    "per_source": {
+      "arxiv": 13,
+      "google_news": 320,
+      "idw": 0,
+      "maschinenmarkt": 2,
+      "industry_of_things": 0
+    },
+    "per_news_type": {
+      "research": 0,
+      "competitor": 4,
+      "industry": 0,
+      "funding": 0,
+      "regulation": 4,
+      "events": 0
+    },
+    "per_signal": {
+      "threat": 2,
+      "opportunity": 5,
+      "watch": 1
+    },
+    "per_watch_field": {
+      "ai-production": 1,
+      "iiot-edge": 1,
+      "robotics": 2,
+      "regulation": 4
+    }
+  },
+  "items": [
+    {
+      "id": "gn-e8b95c0c50",
+      "source": "google_news",
+      "title": "CBAM-Vorlage der EU-Kommission: Emissionsberichte für die Definitivphase",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHNOdTVKUHpzdVlFTTJyNGxNSy1BNEd3c3dud1l3Q2s2dGFJY2tMdkExN0tOaXZCY0tiM0JldzVweWxjOTRHV1N6T2x3QWUxc0ZVanc1Wk1XNWJMMjRtV2k0ekkySDdVVmwzZ1M2aTcyRjJ4V2hJcEdDMWFNdFhtdzhVcUFXMndkWFp2aS1kTUVSS3Fha3JRcFRFYUt2dE9yRkJZWjhlQm9QWkYwcTF3LXVpNkg0ZmdKYXpV",
+      "date": "2026-12-18",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 9,
+      "reason": "CBAM definitive-phase reporting template sets concrete emissions reporting duties for importers of steel, aluminium and other covered goods now.",
+      "publisher": "AD HOC NEWS",
+      "story": "EU CBAM definitive-phase reporting template",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-3e8630c011",
+      "source": "google_news",
+      "title": "MC600 mobile manipulator combines UR cobot with MiR base",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNktaSzhYTTBidFZhb1cwNmNIRjRSUnFsOGlHaGR0cmZnQWNfdzhBZjVYRkgtR05ZVTVicGpPS3l6ZFg0OGM0MlVWV1B6WjY0WjhRdXh5Y0hCQmdpbmlKbDR0UEdtRXZTQU5EcGV4Nko5ajdLTm4wTXBWU3JXQnhBal9ad2JYdk5JeHJobVR0ZkF1dw",
+      "date": "2026-12-20",
+      "snippet": "",
+      "watch_field": "robotics",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 8,
+      "reason": "Universal Robots' MC600 pairs a cobot with a mobile base, giving mid-sized plants a ready-made option for flexible machine tending and material transport.",
+      "publisher": "The Robot Report",
+      "story": "Universal Robots MC600 mobile manipulator",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-a61fa118c0",
+      "source": "google_news",
+      "title": "TARS Robotics deploys embodied AI robots in Aptiv factories",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXowS1ZUS0RDdHBSelRKN1c5ZzBfeEZseTE1Rjc4b2s5a0tVYkhDZ09VN2xxUS1YTnhwbl9mTDdaQnpwNGd4Yld3OTEtSW9BOWx2S0djOFNvSzI3Y1liVGsyTVE1cmlpaGs3OHZoYXZGY1ppMDhXQUp4QjlIa1NncnBMVUx2T1hVcV9iQzFqbjl3QmVGNXpWOFZGcHRkc3NaTXlpTnZYOEhieDFkdnRB",
+      "date": "2026-12-19",
+      "snippet": "",
+      "watch_field": "iiot-edge",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 8,
+      "reason": "Embodied AI robots are being deployed in a real automotive-supplier plant, offering a proven reference for mid-sized suppliers weighing labour-saving automation.",
+      "publisher": "Foro3D",
+      "story": "TARS embodied AI robots at Aptiv",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-c114e5e44a",
+      "source": "google_news",
+      "title": "Cyber Resilience Act: Why Machine Builders Must Rethink Cybersecurity From the Design Stage",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYUhPV2RheGtZcG4tU0hNckYzajRlQl9STlNQQkZqM01OU1pmTzlqbVpMbGZkRFhJeUE5OVlrV1ZIdTF0Q25mWTU3VHZrWDMwUzRicXhNZTdiTDR6V2MzcDU5eWpOY08wV01qTkh4OHNLMVJvT3FIRDV2WmRiY1ZkUHhORzBOYmRxVUliRzIybGJBSWhKa183TzNDX2pEbl9UeGM4SGtFcjVQRDR2TjRfRHg1ek1mRzZyVThja2VVRThlZ3NPcGpGc29rblRiQWc",
+      "date": "2026-12-18",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "CRA obligations for machine builders' connected products, including design-stage security and vulnerability reporting, have fixed deadlines; start gap analysis now.",
+      "publisher": "DirectIndustry e-Magazine",
+      "story": "Cyber Resilience Act machine builder obligations",
+      "also_reported_by": [
+        "Computer Weekly"
+      ]
+    },
+    {
+      "id": "gn-e1fa98e76d",
+      "source": "google_news",
+      "title": "EU considers extra free carbon allowances for steel and CBAM-listed exports",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHdtRkJyY3h6c2ZTc213c1JIRGtyYU1vaUg1YmlQcVgzNzNlakdqTFEwbkktU1dQZlAtUXktVGkyVlI5N3pHRXlSXzd4ajFDa1lsSXk3eTZIRGFUVzBKRk1ncUtoYVBiZ1JKMEN0Q0xQTUJER0VUMTA0VXVJM29rbDVzblBLSThuX3ZETG1fTTRZdTZtWFlMUDR0cWdpdFVSMUxrcXNMQkl6dDA",
+      "date": "2026-12-18",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "watch",
+      "relevance": 7,
+      "reason": "Proposed extra free allowances for steel and CBAM-listed exports could ease carbon cost for metal exporters, but the measure is still under consideration.",
+      "publisher": "Yieh Corp.",
+      "story": "EU extra free allowances steel CBAM",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-3180c5f032",
+      "source": "google_news",
+      "title": "Keysight Establishes Certification Body to Support EU Cyber Resilience Act Conformity Assessment",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPREl3c3p2S01DR1BHcnRSUFkzNWJ5QTVoZ0xFRGhobkZzWU1LWVgzTjBBVGIxUlU5UEsxcnREaUJJZGptY3c5dXJkQ3ZzUUxLbGhiTGtTSTd3c2l0QXluWUUzVXhuQkVqMFpxS0xDUWFGU2l0emlVYnBscWVfZzlnZTV6Y1RCZ2ZrS3p6ZGw4VHhaWUhEbnJic0hhc3M",
+      "date": "2026-12-17",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "A test-and-measurement vendor now offers Cyber Resilience Act conformity assessment, giving manufacturers a local option to certify products before obligations bite.",
+      "publisher": "Yahoo! Finance Canada",
+      "story": "Keysight founds CRA certification body",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-4623ed4199",
+      "source": "google_news",
+      "title": "EU-KI-Plan für Industrie: Neue Strategie soll Rückstand verkleinern",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTVREZUlZVUJocUVZelZZNnM1dGRMV1liSW84S3R1Tk5vWnhtLXZmcHJsdkx1Ulk2T0FzUmFLbjF1cDZRb21JR3kzUHpjOHVraXVFeGlSLTgta1pTbk1SM1h0YkdaQ253VVNXcVYwcHVSdHpTRkctb3NPNHpnV3loOGk3aw",
+      "date": "2026-12-16",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "regulation",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "New EU AI strategy for industry aims to close the adoption gap; watch for funding and support programmes for SME AI adoption on the shop floor.",
+      "publisher": "Yahoo Nachrichten",
+      "story": "EU AI strategy for industry",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-656a706e6e",
+      "source": "google_news",
+      "title": "AMT Expands Collaborative Palletizing Offering with Maverick Mobile Cobot Palletizer",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05ZW9uSXpZanR2eFg4ZUVSb3Vva3l4UEprNkRWb0FkSzhPblpnS0dZXy1xNHJZLUJzY2JYdGp1dzdNOU1WaTVUMUpKS1N2LTBQbVpKSHNUTjE",
+      "date": "2026-12-16",
+      "snippet": "",
+      "watch_field": "robotics",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "Mobile cobot palletizer offers a deployable, lower-cost automation option for mid-sized plants facing labour shortage in end-of-line packaging.",
+      "publisher": "Webull",
+      "story": "AMT Maverick mobile cobot palletizer",
+      "also_reported_by": []
+    }
+  ]
+}
