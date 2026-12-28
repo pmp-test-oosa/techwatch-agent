@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "profile": "tmg-radar",
+  "week": "2026-W52",
+  "week_number": 52,
+  "window": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "generated_at": "2026-12-28T14:15:55+00:00",
+  "backfilled": false,
+  "quiet_week": false,
+  "dry_run": false,
+  "provider": "claude_subscription",
+  "models": {
+    "score": "haiku",
+    "digest": "sonnet"
+  },
+  "headline": "CBAM transitional portal closes 4 January; certificates from February",
+  "summary": [
+    {
+      "text": "The EU's CBAM transitional reporting portal closes on 4 January 2027, so affected importers have only days to submit and secure any outstanding reports.",
+      "item_ids": [
+        "gn-6a4a2a4b72",
+        "gn-bbf9b09136"
+      ]
+    },
+    {
+      "text": "CBAM certificate sales start on 1 February 2027, so manufacturers importing carbon-intensive inputs need to plan purchase timing and cost budgets now.",
+      "item_ids": [
+        "gn-9b5e5e1a7f"
+      ]
+    },
+    {
+      "text": "New CBAM default values and a transitional registry make it necessary to check the input data behind embedded-emissions calculations and reports.",
+      "item_ids": [
+        "gn-72fb7362f0",
+        "gn-a19ce35103"
+      ]
+    },
+    {
+      "text": "Tighter scrap verification under CBAM could make secondary aluminium costlier than primary from 2028, a risk for aluminium users that depends on how the rules develop.",
+      "item_ids": [
+        "gn-2a4bd2019b"
+      ]
+    },
+    {
+      "text": "Automation options include Siemens' industrial AI, digital twins and Eigen Engineering Agent, and a plug-and-play 7-axis cobot deburring cell for metal finishing, though cost and fit need checking.",
+      "item_ids": [
+        "gn-8b74771841",
+        "gn-298e6ccd00"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "text": "Import or customs lead: before 4 January, check the CBAM transitional portal for outstanding reports, submit them and save copies of all filings.",
+      "item_ids": [
+        "gn-6a4a2a4b72",
+        "gn-bbf9b09136"
+      ]
+    },
+    {
+      "text": "Finance and purchasing: estimate 2027 CBAM certificate costs for covered imports, check the new default values and request actual emissions data from key suppliers.",
+      "item_ids": [
+        "gn-9b5e5e1a7f",
+        "gn-72fb7362f0"
+      ]
+    }
+  ],
+  "top_signal": "gn-6a4a2a4b72",
+  "stats": {
+    "scanned": 325,
+    "after_dedupe": 305,
+    "scored": 100,
+    "kept": 8,
+    "threats": 6,
+    "opportunities": 2,
+    "watch": 0,
+    "sources": 204,
+    "per_source": {
+      "arxiv": 6,
+      "google_news": 316,
+      "idw": 2,
+      "maschinenmarkt": 1,
+      "industry_of_things": 0
+    },
+    "per_news_type": {
+      "research": 0,
+      "competitor": 2,
+      "industry": 0,
+      "funding": 0,
+      "regulation": 6,
+      "events": 0
+    },
+    "per_signal": {
+      "threat": 6,
+      "opportunity": 2,
+      "watch": 0
+    },
+    "per_watch_field": {
+      "ai-production": 1,
+      "iiot-edge": 0,
+      "robotics": 1,
+      "regulation": 6
+    }
+  },
+  "items": [
+    {
+      "id": "gn-6a4a2a4b72",
+      "source": "google_news",
+      "title": "CBAM-Übergangsportal schließt am 4. Januar: So sichern Firmen ihre Berichte",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAta3VHb0lnLU1QNnIxNjF4WXUwR2ktZEdPNEEwR2ZWYUJ3aXBRRWJTYmhLdnlDYW5OWnVLY3VhanZzQ0l4NnROd1hPdEREdzhXNjdvYWNSNGstaXpzQU9ESGFQbXdCUWFpUEVJU3RxZUMwSmRsQ3Ffc2g0RFIxdw",
+      "date": "2026-12-23",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 9,
+      "reason": "The CBAM transitional portal closes 4 January 2027; manufacturers must submit outstanding reports before then or risk missing the deadline.",
+      "publisher": "Netz Trends",
+      "story": "EU CBAM transition ends January 2027",
+      "also_reported_by": [
+        "Fastener + Fixing Magazine"
+      ]
+    },
+    {
+      "id": "gn-bbf9b09136",
+      "source": "google_news",
+      "title": "European Commission to close CBAM transitional period reporting portal on January 4, 2027",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTEzMk9NaU9KTkZSRVpUVjNwWjZSZEJIbFZBVTJWcGUwckhNeENVTE9NaEFWVXFKZWNHMUxaV0x2NDZNcTBvZjd6eGk0a29nZVJ2VjNEWFdzeTZTN0JkWEE5ajNPUXk4QlVRdE1XdjdOOTdwNTM1X1NaS1dqWkZmWXpEbHZaZWNGbFpDWmRmcUVaV3FraGFtVUtwUG9EaGNlcmwzVldaYnkyUlh0YXE0cGtmMzhPeEHSAbwBQVVfeXFMUG9fb3JHX2ltQUNWbFZ1STBoVFJwMXNLSEZVdmtnY0g4STN3SzJCYi1IOGNnb2gxTkYyZVdwd1JodzRJTmVrNFFYUDR0aDdQR2NnMXQ0X1N5bHhNSU1YcTZtNXIybEtZZVpzWllUNDIxeFpYZmlCRXltcXBfNkE4WHlyMlNtdkFMV1dacW5xdlRKcDcyMDdtRnhGNHNyc0RXcXpqOXVJbmhVaWFwcWJwUW1tVjJHZEZtWjMyUkY",
+      "date": "2026-12-23",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 9,
+      "reason": "The EU CBAM transitional reporting portal closes on 4 January 2027, a deadline within a week, so importers must submit any outstanding reports before then.",
+      "publisher": "GMK Center",
+      "story": "EU closes CBAM transitional reporting portal",
+      "also_reported_by": [
+        "Torque-Expo",
+        "AL Circle"
+      ]
+    },
+    {
+      "id": "gn-72fb7362f0",
+      "source": "google_news",
+      "title": "CBAM: New Default Values and Transitional Registry",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vdkN0UVlmMkgtUjc1bVlKbENWM1hKNzlqSTZFRE5LTkhncjVWeWZsWnVydEVGTkJlTlF6QlQtUW9qVkMxSnprTjhmZUt0LXVtaDBXUEpiR2Z6RHhnQWtNWmZ0WWdiTWx4OEZ3SjhZeHE3V2J0dU4wMlBTTmM",
+      "date": "2026-12-23",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "New CBAM default values and a transitional registry change how importers must calculate and report embedded emissions, so manufacturers must check their input data.",
+      "publisher": "Steel and Stainless Steel News",
+      "story": "CBAM default values, transitional registry",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-2a4bd2019b",
+      "source": "google_news",
+      "title": "EU CBAM 2028: Could secondary aluminium become costlier than primary as scrap verification tightens?",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa1U5ZmJ5YWcwLTM1TjZXc1hudTNVZFE1VVFrbFVGQmZ4VTY4TjBONnFZZ3VHQ1AyVzY2SzBBbEl3Qm9JYWNvdmxWU1NaT01RUllyQ0xZd08zbmlhNW8ydzAzdlJ1M1BCdnhVWnQ2emhRMzlCYmdyV2FyUEVpVzVOdWZqVEdUWkRMaGk3aUJBNmRoZmdtamp0VmVkWVNvR2RCOFE2dl9iTE1ZQktiTXBKWWh3THRJblhkVU4xRi1ib1o5c2pPbEMwWjNUUW5XenRh",
+      "date": "2026-12-22",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 8,
+      "reason": "Tighter CBAM scrap verification could make secondary aluminium costlier than primary, raising input costs for aluminium-using manufacturers and requiring verified supply documentation.",
+      "publisher": "AL Circle",
+      "story": "EU CBAM secondary aluminium scrap verification",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-a19ce35103",
+      "source": "google_news",
+      "title": "Neue EU-CBAM-Vorschriften, die exportierende Unternehmen beachten sollten.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWXkwLXh3dEF2MWZqTXdBeHhLZnY5clN0WmpzQ1RYd2pENldaU1ZsUnhrR0RhZUxMaDYyUlBwY25qWkg4YUhDS21oVXQ3YTZsci1ZUkpZWXFsY1hGalVyY3VCNUJzVzBLQndnRFBJLUJVeDZIVG5FMEhhbFNXZXBnVTRYWFBJLXpGREM3SlpnR0s",
+      "date": "2026-12-25",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 7,
+      "reason": "New EU CBAM obligations apply to exporters and importers of covered goods, so manufacturers must review reporting and cost exposure now.",
+      "publisher": "Vietnam.vn",
+      "story": "New EU CBAM rules for exporters",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-9b5e5e1a7f",
+      "source": "google_news",
+      "title": "EU-CBAM: Zertifikatsverkauf startet am 1. Februar 2027 – Was kommt auf Heidelberg Materials Aktie und Stahlwerte zu?",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkE4VzZOUWNwYUN6cWQwTmdUQzBOZTF6WXpqbjBJOFhaaDJ3Q2sxb3NpbkZNTnYxb2VBenRFS1AzZUhOWDhGcm0wU0l0U0Z1S3BjZHVPM0p3djlrV0c4ZWN6QW80U2VBS0I2ZVk5MXJvQzl1a2pWNG5oX0Z5anNnUkh4V0xqMWswV2FwMUpJYi1JVlZGbG9UdXY0UmF2MDcwVlRpM25yTjJhNGcxOHBz",
+      "date": "2026-12-24",
+      "snippet": "",
+      "watch_field": "regulation",
+      "news_type": "regulation",
+      "signal": "threat",
+      "relevance": 7,
+      "reason": "CBAM certificate sales start 1 February 2027, so importers of carbon-intensive inputs must plan purchase timing and cost budgets now.",
+      "publisher": "AktienCheck.de",
+      "story": "CBAM certificate sales start February 2027",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-8b74771841",
+      "source": "google_news",
+      "title": "AI for the real world: Industrial AI, digital twins and the Eigen Engineering Agent at Siemens’ Transform",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOem1LaEl2c2cwNHRlYmtaUk5UMGszVUJYTjFSRE5rOXl6VXpaa0M5Z3llQ19iSlhEUkVHM0l0WWRoTFh0anNlUjU4WmtwV0YtNUcxLUYtYlVrY1lqWkU5YVkwOW1hUVgtQTBvZFVGNDdNQkVfQ0dGUHVrWklvYjdSRmpaRE9RR2pnYXpUaWdpbE9ubnliV1hYc2pFRmhtc1l0WEE5ZDljTV9aejNsd1hsVmVlbE5qbXBSZndiNldxb1NPZWNRWTZVY1J4MzlMcFdCSlZOTUptWjdFZTdOV0xBOEEyQXZGVk8yVzFkTi01NDNvdkFFWnI0R2kyQzB2ZTRMOHh6dXpiZm1xdTVEdkt5UHYxQkY2VTFNZWIxQtIBogJBVV95cUxPckRMUmdZWndHbGVUamppRWI1X2trVV9jSTdCRGJVeEZBT0dTMURQeVU3ZGZTZ0JVLVVuWGxWa3NOUmZXYXNyRUpUTXY1eHhNeDIwU0xzWGFxanJkN3Y3UEcxby1QRlY3bjNCMU1VU19iSFoyQksxZWRtQ0cyeUQzbC10WkFUQUFDbXFtclYxSUFRWmpSRFZ5SEVQV1lmLVhrY1cybkRqRDFUbjItdDJFeVVtV09BQng2cW45dktTYXhWM3I5aFZodmRMaXRIeGZFNFVjV0dfalkxNHhWQ0ZXV1RvRFN6YktLN05LNFQ2QU5VY0lSOHViM2ZYQmtQank5TTduUGFKN3hrVlJKY2hXNHdRRWNPM2VUbTI5NlQxUzNxdw",
+      "date": "2026-12-23",
+      "snippet": "",
+      "watch_field": "ai-production",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "Siemens shows agentic AI, digital twins and an engineering agent for plants; mid-sized firms can pilot these, but costs and fit need checking.",
+      "publisher": "The Economic Times",
+      "story": "Siemens Transform AI factory-floor showcase",
+      "also_reported_by": []
+    },
+    {
+      "id": "gn-298e6ccd00",
+      "source": "google_news",
+      "title": "Plug-and-play deburring cell built around 7-axis cobot",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVBRVEFXUVAtVjN4dE85dzhzNTV5Q2xibWJIdk9ycHJfSG9GUENMbno4TWtfYTM0SzdYSWd1aHdpLW85VmZrLXgtYU54UHA4eDg3QUc0LXZHMmdNazh0eERHU3N4RzExZ2RlMmtaNnFTd2dmUDZWME5UbXVkNmpablRHdnhISHZ3VE9MLU5peEIwQ3FXT0d6Y3BxenVzZ0dtLWUzYjB4UDlnMHNWQkhnSEQyS3cxM2pYV0h6bU5xQ2FVV0E",
+      "date": "2026-12-21",
+      "snippet": "",
+      "watch_field": "robotics",
+      "news_type": "competitor",
+      "signal": "opportunity",
+      "relevance": 7,
+      "reason": "A plug-and-play cobot deburring cell is a ready-made automation option against labour shortage in metal parts finishing.",
+      "publisher": "The Fabricator",
+      "story": "Plug-and-play cobot deburring cell",
+      "also_reported_by": []
+    }
+  ]
+}
