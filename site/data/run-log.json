@@ -7,6 +7,25 @@
         "start": "2026-12-21",
         "end": "2026-12-27"
       },
+      "generated_at": "2026-12-29T13:31:47+00:00",
+      "status": "skipped",
+      "backfilled": false,
+      "dry_run": false,
+      "provider": "claude_subscription",
+      "trigger": "schedule (fallback)",
+      "run_id": "52531308334",
+      "run_url": "https://github.com/pmp-test-oosa/techwatch-agent/actions/runs/52531308334",
+      "llm_calls": 0,
+      "duration_s": 0.0,
+      "note": "Digest for 2026-W52 already exists (generated 2026-12-28 14:15 UTC); nothing to do."
+    },
+    {
+      "profile": "tmg-radar",
+      "week": "2026-W52",
+      "window": {
+        "start": "2026-12-21",
+        "end": "2026-12-27"
+      },
       "generated_at": "2026-12-28T14:15:55+00:00",
       "status": "published",
       "backfilled": false,
